@@ -1,3 +1,3 @@
 Welcome to the Osprey wiki! This area is home to supporting materials such as meeting notes or evaluations that don't cleanly fit within the codebase itself.
 
-For documentation, see the [`/docs` directory in-tree](https://github.com/roostorg/osprey/tree/main/docs).
+For technical documentation, see the [`/docs` directory in-tree](https://github.com/roostorg/osprey/tree/main/docs).
