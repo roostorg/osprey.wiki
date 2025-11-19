@@ -1,4 +1,10 @@
-[ROOST](https://roost.tools) co-hosted a side event with [The Christchurch Call Foundation](https://www.christchurchcall.org/) at the UN General Assembly in 2025 (UNGA80). We facilitated a rose-bud-thorn[^1] exercise to examine and collect feedback about Osprey. To promote the culture of openness and transparency, these are the raw notes from the session.
+[ROOST](https://roost.tools) co-hosted a side event with [The Christchurch Call Foundation](https://www.christchurchcall.org/) at the UN General Assembly in 2025 (UNGA80). We facilitated a rose-bud-thorn[^1] exercise to examine and collect feedback about Osprey. To promote the culture of openness and transparency, these are the raw notes from the session and some insights we drew based on the discussion.
+
+## ROOST Insights and Takeaways
+The session brought together participants from diverse backgrounds, including civil society organizations, policy teams from tech companies, and policymakers. Most attendees were not software engineers or data analysts, which shaped the nature of the discussion and feedback we received. We noticed a significant knowledge gap around open source software and how it differs fundamentally from OSINT (Open Source Intelligence) tools. This distinction became important as the conversation developed. Osprey is designed as internal platform tooling that helps tech companies monitor and respond to harmful content on their own platforms. The data processed by Osprey stays within each platform and is only accessible to that platform's trust and safety teams. Unlike OSINT tools or signal-sharing systems, Osprey does not expose platform data to external parties.
+
+Some concerns raised during the session were thoughtful and valid for certain types of tools, but may not apply to Osprey specifically given its design as internal infrastructure. Understanding this distinction helps contextualize the feedback below.
+
 
 ## Rose
 
@@ -63,7 +69,7 @@ _Opportunities for growth or future goals_
 * Feasibility adaptable  
 * Potentially useful features  
 * Would this be applicable to legal but harmful content, should it be?  
-* Move beyond content signals to ID then lawyer network and behavioral signals for prevention  
+* Move beyond content signals to ID larger network and behavioral signals for prevention  
 * Leveraging at scale with automation  
 * Safeguarding youth and extending to smaller tech companies  
 * Roll in more platform interfaces  
